@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+ 
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="??????.................." />
+    <meta name="keywords" content="?????..................." />
+    <meta name="author" content="Team Dev. Ninnin SAU WOW WOW WOW" />
+    <!-- <title>PageName - WebApp/WebSite Name</title> -->
+    <title>หน้าแรก - มหาวิทยาลัยเอเชียอาคเนย์</title>
+    <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon" />
+  </head>
+ 
+  <body>
+    <img style="width: 150px; height: 150px; display: block; margin: auto;" src="./images/logo.png" alt="">
+    <h1 style="color:#001eff; text-align: center;">MY PROFILE IoT-SAU</h1>
+    <h3 style="color: #ff0000; text-align: center;">Chanintorn Chalermsuk</h3>
+    <span style="font-size: 25px; font-weight: bold; display: block; text-align: center;">
+        ID: 6XXXXXXXXXXXXXX
+    </span>
+    <div>
+        <button style="display:block; margin: auto; padding: 20px;">CLICK ME</button>
+    </div>
+    <hr>
+    <p style="text-align: center; padding: 0px 50px;">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam ipsum quae sit. Rem officiis eligendi debitis repudiandae veritatis reiciendis ut ipsam hic corrupti quos eveniet, ipsum sint aliquid voluptatum fugiat sit non neque, exercitationem porro aut distinctio. Veniam atque odio ipsum at aut eum dolorum magni! Velit nemo excepturi necessitatibus.
+    </p>
+    <hr>
+    <p style="text-align: center; padding: 0px 50px;">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Numquam aliquid debitis suscipit laboriosam minima labore quidem reiciendis minus et ea. Voluptatibus dolor dolore quidem fuga iste. Cupiditate magnam ab deleniti quasi hic molestias atque obcaecati, dolores ipsa, tempore vel temporibus amet quidem fuga, ea officiis adipisci? Officia repudiandae molestias tempore.
+    </p>
+    <hr>
+    <div style="text-align: center;">
+        <span style="font-weight: bold;">Copyright © 2025 by IoT SAU</span>
+        <br>
+        <span style="font-weight: bold;">มหาวิทยาลัยเอเชียอาคเนย์</span>
+    </div>
+  </body>
+</html>
